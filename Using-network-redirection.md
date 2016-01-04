@@ -39,6 +39,10 @@ Add the anchor for loading to pf.conf:
     29d27
     < load anchor "com.threadwaste" from "/etc/pf.anchors/com.threadwaste"
 
+Load the anchor set:
+
+    $ pfctl -evf /etc/pf.conf
+
 Run finto:
 
     $ finto
